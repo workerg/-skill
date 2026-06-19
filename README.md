@@ -1,4 +1,4 @@
-# Programmer Resume Generator（程序员简历生成器）
+# 程序员简历生成skill
 
 一个 Claude Code 技能插件skill，面向程序员的智能简历生成工具。覆盖 **Java、Python、C++、嵌入式、C#、AI 应用开发、大模型训练、前端、云原生、数据工程** 等多个技术方向。
 
